@@ -1,0 +1,39 @@
+<style>
+    h2::after{
+        content:"";
+        display: block;
+        width:50px;
+        height:2px;
+        background-color: black;
+        margin-top:5px;
+    }
+    div{
+        width: 100px;
+        height: 100px;
+        background-color: blue;
+        transition: background-color 0.5s ease;
+    }
+    div:hover{
+        background-color: coral;
+    }
+    
+    @keyframes move {
+    0% { transform: translateX(0); }
+    50% { transform: translateX(100px); }
+    100% { transform: translateX(0); }
+    }
+    div {
+    width: 50px;
+    height: 50px;
+    background-color: lightcoral;
+    animation: move 2s infinite;    
+    }
+</style>
+<div></div>
+
+</style>
+<h2>subheading</h2>
+<div>
+
+
+</div>
